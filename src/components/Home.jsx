@@ -687,7 +687,8 @@ export const Home = () => {
           <div className="home-image-wrapper">
             <div className="image-frame">
               <img
-                src="/Photo.jpg"
+                // src="/Photo.jpg"
+                src="/pastport.png"
                 alt="Subrata Mandal - MERN Stack Developer"
                 className="profile-image"
               />
