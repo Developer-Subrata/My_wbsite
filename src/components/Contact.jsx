@@ -21,10 +21,10 @@ const SOCIALS = [
   },
   {
     label: 'Instagram',
-    href: 'https://www.instagram.com/s_u_b__r__a__t__a/?__pwa=1#',
+    href: 'https://www.instagram.com/reel/Dg2ecUxnVt5/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==',
     icon: <FaInstagramSquare />,
     color: '#E1306C',
-    handle: '@s_u_b__r__a__t__a',
+    handle: '@s_ubrat_a',
   },
   {
     label: 'LinkedIn',
